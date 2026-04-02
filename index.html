@@ -1,0 +1,644 @@
+html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AyurFood Wisdom – Ancient Ayurvedic Wisdom for Modern Healthy Living</title>
+<meta name="description" content="Decode classical Ayurvedic texts like Charaka Samhita and Ashtanga Hridaya. Get practical, modern guidance on Ayurvedic diet, food combinations, dosha-based eating, and digestive health.">
+<meta name="keywords" content="Ayurvedic diet, what to eat Ayurveda, Ayurvedic food combinations, healthy digestion Ayurveda, Ayurvedic daily routine, Vata Pitta Kapha diet">
+<meta property="og:title" content="AyurFood Wisdom – Ancient Ayurvedic Wisdom for Modern Healthy Living">
+<meta property="og:description" content="Classical Ayurvedic texts decoded into practical modern health guidance for eating, digestion, and lifestyle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--green-deep:#1E4D1E;--green-mid:#2E6B2E;--green-light:#4A8C3F;--green-pale:#EAF2E5;--green-ultra:#F3F8EF;--gold:#C4913A;--gold-light:#E8C97A;--gold-pale:#FBF4E5;--white:#FFFFFF;--cream:#FAFAF5;--text-dark:#1A2211;--text-mid:#3D4A38;--text-light:#6B7C65;--border:#D8E6CF;--shadow:rgba(30,77,30,0.10)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text-dark);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,h4,h5{font-family:'Playfair Display',serif;line-height:1.25}
+p,li{font-family:'Lora',serif;color:var(--text-mid)}
+a{text-decoration:none;color:inherit}
+img{max-width:100%}
+.page{display:none}
+.page.active{display:block}
+.topbar{background:var(--green-deep);color:rgba(255,255,255,0.75);font-size:12px;text-align:center;padding:7px 20px;font-family:'DM Sans',sans-serif;letter-spacing:0.3px}
+nav{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:1000;box-shadow:0 2px 16px var(--shadow)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;height:68px;gap:24px}
+.logo{display:flex;align-items:center;gap:10px;cursor:pointer;flex-shrink:0}
+.logo-icon{width:40px;height:40px;background:linear-gradient(135deg,var(--green-mid),var(--green-light));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px}
+.logo-name{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--green-deep)}
+.logo-sub{font-size:10px;color:var(--gold);font-family:'DM Sans',sans-serif;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;display:block;margin-top:1px}
+.nav-links{display:flex;gap:2px;list-style:none;flex:1;flex-wrap:wrap}
+.nav-links li span{font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;color:var(--text-mid);padding:7px 10px;border-radius:8px;cursor:pointer;transition:background 0.2s,color 0.2s;white-space:nowrap;display:block}
+.nav-links li span:hover,.nav-links li span.active{background:var(--green-pale);color:var(--green-deep)}
+.nav-search{display:flex;align-items:center;gap:8px;background:var(--green-ultra);border:1px solid var(--border);border-radius:24px;padding:8px 16px;flex-shrink:0}
+.nav-search input{border:none;background:transparent;font-family:'DM Sans',sans-serif;font-size:13px;color:var(--text-dark);outline:none;width:130px}
+.nav-search input::placeholder{color:var(--text-light)}
+.hamburger{display:none;background:none;border:none;cursor:pointer;padding:4px;font-size:22px}
+.hero{background:linear-gradient(135deg,var(--green-deep) 0%,var(--green-mid) 60%,#3A7A2E 100%);padding:90px 24px 80px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-80px;right:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(196,145,58,0.15) 0%,transparent 70%);border-radius:50%}
+.hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(196,145,58,0.2);border:1px solid rgba(196,145,58,0.4);border-radius:20px;padding:5px 14px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;color:var(--gold-light);letter-spacing:1px;text-transform:uppercase;margin-bottom:20px}
+.hero h1{font-size:clamp(2.2rem,4vw,3.2rem);color:var(--white);font-weight:700;line-height:1.15;margin-bottom:22px}
+.hero h1 em{color:var(--gold-light);font-style:italic}
+.hero-desc{font-family:'Lora',serif;font-size:1.05rem;color:rgba(255,255,255,0.82);line-height:1.75;margin-bottom:32px;max-width:480px}
+.hero-buttons{display:flex;gap:14px;flex-wrap:wrap}
+.btn-primary{background:linear-gradient(135deg,var(--gold),#B8832A);color:white;font-family:'DM Sans',sans-serif;font-weight:600;font-size:14px;padding:13px 26px;border-radius:30px;border:none;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 4px 18px rgba(196,145,58,0.35);letter-spacing:0.3px}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(196,145,58,0.45)}
+.btn-outline{background:transparent;color:white;font-family:'DM Sans',sans-serif;font-weight:600;font-size:14px;padding:12px 26px;border-radius:30px;border:1.5px solid rgba(255,255,255,0.4);cursor:pointer;transition:border-color 0.2s,background 0.2s}
+.btn-outline:hover{border-color:white;background:rgba(255,255,255,0.1)}
+.hero-visual{display:flex;flex-direction:column;gap:14px}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat-card{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.15);border-radius:14px;padding:20px;backdrop-filter:blur(4px);text-align:center}
+.stat-number{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--gold-light)}
+.stat-label{font-family:'DM Sans',sans-serif;font-size:12px;color:rgba(255,255,255,0.7);margin-top:4px}
+.hero-sources{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);border-radius:14px;padding:18px 22px}
+.hero-sources-title{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:var(--gold-light);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px}
+.source-list{display:flex;flex-wrap:wrap;gap:8px}
+.source-tag{background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.8);font-family:'DM Sans',sans-serif;font-size:12px;padding:4px 12px;border-radius:12px;font-style:italic}
+.section{padding:70px 24px}
+.section-alt{background:var(--green-ultra)}
+.section-gold{background:var(--gold-pale)}
+.container{max-width:1200px;margin:0 auto}
+.section-header{text-align:center;margin-bottom:50px}
+.section-label{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.section-title{font-size:clamp(1.8rem,3vw,2.5rem);color:var(--green-deep);margin-bottom:14px}
+.section-sub{font-family:'Lora',serif;font-size:1.05rem;color:var(--text-light);max-width:560px;margin:0 auto;line-height:1.75}
+.category-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.cat-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:28px 22px;text-align:center;cursor:pointer;transition:transform 0.25s,box-shadow 0.25s,border-color 0.25s}
+.cat-card:hover{transform:translateY(-6px);box-shadow:0 16px 40px var(--shadow);border-color:var(--green-light)}
+.cat-icon{font-size:2.2rem;margin-bottom:14px;display:block}
+.cat-name{font-family:'Playfair Display',serif;font-size:1rem;font-weight:600;color:var(--green-deep);margin-bottom:6px}
+.cat-desc{font-family:'DM Sans',sans-serif;font-size:12px;color:var(--text-light);line-height:1.5}
+.articles-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.article-card{background:var(--white);border:1px solid var(--border);border-radius:18px;overflow:hidden;cursor:pointer;transition:transform 0.25s,box-shadow 0.25s}
+.article-card:hover{transform:translateY(-5px);box-shadow:0 16px 40px var(--shadow)}
+.article-thumb{height:180px;background:linear-gradient(135deg,var(--green-mid),var(--green-light));display:flex;align-items:center;justify-content:center;font-size:3.5rem;position:relative}
+.article-thumb-overlay{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(30,77,30,0.4),transparent);height:60px}
+.article-tag{position:absolute;top:14px;left:14px;background:rgba(255,255,255,0.9);color:var(--green-deep);font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;padding:4px 10px;border-radius:20px;letter-spacing:0.5px}
+.article-body{padding:22px}
+.article-meta{font-family:'DM Sans',sans-serif;font-size:12px;color:var(--text-light);margin-bottom:8px}
+.article-title{font-size:1.1rem;color:var(--green-deep);margin-bottom:10px;line-height:1.35}
+.article-excerpt{font-family:'Lora',serif;font-size:0.88rem;color:var(--text-light);line-height:1.65;margin-bottom:16px}
+.article-readmore{font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;color:var(--green-mid)}
+.benefits-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.benefit-card{background:var(--white);border-left:4px solid var(--gold);border-radius:0 14px 14px 0;padding:24px 22px;box-shadow:0 4px 20px var(--shadow)}
+.benefit-icon{font-size:1.8rem;margin-bottom:12px;display:block}
+.benefit-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--green-deep);margin-bottom:8px}
+.benefit-text{font-family:'Lora',serif;font-size:0.88rem;color:var(--text-light);line-height:1.65}
+.newsletter-box{background:linear-gradient(135deg,var(--green-deep) 0%,var(--green-mid) 100%);border-radius:24px;padding:50px 48px;text-align:center;position:relative;overflow:hidden}
+.newsletter-box::before{content:'';position:absolute;top:-60px;right:-60px;width:260px;height:260px;background:radial-gradient(circle,rgba(196,145,58,0.2) 0%,transparent 65%);border-radius:50%}
+.newsletter-title{font-size:1.9rem;color:white;margin-bottom:12px}
+.newsletter-sub{font-family:'Lora',serif;color:rgba(255,255,255,0.75);margin-bottom:28px;font-size:1rem}
+.newsletter-form{display:flex;gap:12px;max-width:480px;margin:0 auto}
+.newsletter-form input{flex:1;padding:13px 20px;border-radius:30px;border:1.5px solid rgba(255,255,255,0.3);background:rgba(255,255,255,0.12);color:white;font-family:'DM Sans',sans-serif;font-size:14px;outline:none}
+.newsletter-form input::placeholder{color:rgba(255,255,255,0.55)}
+.newsletter-form input:focus{border-color:var(--gold-light)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#B8832A);color:white;font-family:'DM Sans',sans-serif;font-weight:600;font-size:14px;padding:13px 24px;border-radius:30px;border:none;cursor:pointer;white-space:nowrap;transition:transform 0.2s,box-shadow 0.2s}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(196,145,58,0.4)}
+.newsletter-privacy{font-family:'DM Sans',sans-serif;font-size:11px;color:rgba(255,255,255,0.5);margin-top:14px}
+.ad-placeholder{background:repeating-linear-gradient(45deg,var(--green-ultra),var(--green-ultra) 8px,var(--cream) 8px,var(--cream) 16px);border:2px dashed var(--border);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--text-light);font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;letter-spacing:0.5px;text-align:center}
+.ad-banner{height:90px}
+.ad-square{height:250px;width:300px}
+.page-hero{background:linear-gradient(135deg,var(--green-deep),var(--green-mid));padding:60px 24px;text-align:center}
+.page-hero h1{color:white;font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:12px}
+.page-hero p{color:rgba(255,255,255,0.75);max-width:560px;margin:0 auto;font-size:1rem}
+.breadcrumb{font-family:'DM Sans',sans-serif;font-size:12px;color:rgba(255,255,255,0.55);margin-bottom:20px;display:flex;align-items:center;justify-content:center;gap:8px}
+.breadcrumb a{color:rgba(255,255,255,0.7);cursor:pointer}
+.breadcrumb a:hover{color:white}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.mission-card{background:var(--white);border:1px solid var(--border);border-radius:18px;padding:28px;margin-bottom:20px}
+.mission-card h3{font-size:1.1rem;color:var(--green-deep);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.mission-card p{font-size:0.9rem;line-height:1.75}
+.disclaimer-box{background:var(--gold-pale);border:1.5px solid var(--gold-light);border-radius:16px;padding:24px 28px}
+.disclaimer-box h4{font-family:'Playfair Display',serif;color:var(--gold);margin-bottom:10px;font-size:1rem}
+.disclaimer-box p{font-size:0.88rem;color:var(--text-mid);line-height:1.7}
+.timeline{position:relative;padding-left:28px}
+.timeline::before{content:'';position:absolute;left:10px;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--green-mid),var(--gold))}
+.timeline-item{position:relative;margin-bottom:28px}
+.timeline-dot{position:absolute;left:-22px;top:4px;width:14px;height:14px;background:var(--gold);border-radius:50%;border:3px solid var(--cream)}
+.timeline-year{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;color:var(--gold);letter-spacing:1px;margin-bottom:4px}
+.timeline-text{font-family:'Lora',serif;font-size:0.9rem;color:var(--text-mid);line-height:1.65}
+.timeline-text strong{color:var(--green-deep);font-style:italic}
+.guideline-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:36px;border-bottom:2px solid var(--border);padding-bottom:0}
+.tab-btn{font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;color:var(--text-light);padding:10px 16px;background:none;border:none;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-2px;transition:color 0.2s,border-color 0.2s;white-space:nowrap}
+.tab-btn:hover{color:var(--green-mid)}
+.tab-btn.active{color:var(--green-deep);border-bottom-color:var(--green-deep)}
+.tab-content{display:none}
+.tab-content.active{display:block}
+.guideline-block{background:var(--white);border:1px solid var(--border);border-radius:18px;padding:32px;margin-bottom:22px}
+.guideline-block h3{font-size:1.25rem;color:var(--green-deep);margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.guideline-block .source-cite{font-family:'DM Sans',sans-serif;font-size:11px;color:var(--gold);font-style:italic;margin-bottom:16px;display:block}
+.food-lists{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:18px}
+.food-list-good,.food-list-bad{border-radius:12px;padding:18px}
+.food-list-good{background:#F0F9EE;border:1px solid #C5E0BC}
+.food-list-bad{background:#FEF6EE;border:1px solid #F5D8B8}
+.food-list-title{font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px}
+.food-list-good .food-list-title{color:#2A6B2A}
+.food-list-bad .food-list-title{color:#8B5A1A}
+.food-list-good ul li::before{content:'✓';color:#2A6B2A;font-weight:700;margin-right:8px}
+.food-list-bad ul li::before{content:'✕';color:#8B5A1A;font-weight:700;margin-right:8px}
+.food-list-good ul li,.food-list-bad ul li{list-style:none;font-family:'Lora',serif;font-size:0.88rem;padding:5px 0;border-bottom:1px solid rgba(0,0,0,0.05)}
+.dosha-selector{display:flex;justify-content:center;gap:16px;margin-bottom:48px;flex-wrap:wrap}
+.dosha-btn{padding:14px 32px;border-radius:30px;border:2px solid var(--border);background:var(--white);font-family:'Playfair Display',serif;font-size:1.1rem;cursor:pointer;transition:all 0.25s}
+.dosha-btn.vata{--dc:#6B8EC8}
+.dosha-btn.pitta{--dc:#C86B3A}
+.dosha-btn.kapha{--dc:#3A8C6B}
+.dosha-btn:hover,.dosha-btn.active{background:var(--dc);color:white;border-color:var(--dc);box-shadow:0 6px 24px rgba(0,0,0,0.15)}
+.dosha-content{display:none}
+.dosha-content.active{display:grid;grid-template-columns:1fr 2fr;gap:36px}
+.dosha-profile{background:var(--white);border:1px solid var(--border);border-radius:18px;padding:28px;text-align:center}
+.dosha-symbol{font-size:4rem;margin-bottom:14px}
+.dosha-name{font-size:1.6rem;color:var(--green-deep);margin-bottom:6px}
+.dosha-element{font-family:'DM Sans',sans-serif;font-size:13px;color:var(--text-light);margin-bottom:20px}
+.dosha-traits{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:18px}
+.dosha-trait{background:var(--green-pale);color:var(--green-deep);font-family:'DM Sans',sans-serif;font-size:12px;padding:4px 12px;border-radius:12px}
+.dosha-detail{background:var(--white);border:1px solid var(--border);border-radius:18px;padding:28px}
+.dosha-detail h3{font-size:1.15rem;color:var(--green-deep);margin-bottom:16px;padding-bottom:10px;border-bottom:2px solid var(--green-pale)}
+.food-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.food-col h4{font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px}
+.food-col.favor h4{color:#2A6B2A}
+.food-col.avoid h4{color:#8B5A1A}
+.food-col ul{list-style:none}
+.food-col ul li{font-family:'Lora',serif;font-size:0.88rem;padding:5px 0;border-bottom:1px solid var(--border);color:var(--text-mid)}
+.db-search-bar{display:flex;gap:12px;margin-bottom:28px;flex-wrap:wrap}
+.db-search-bar input{flex:1;min-width:200px;padding:12px 20px;border:1.5px solid var(--border);border-radius:30px;font-family:'DM Sans',sans-serif;font-size:14px;outline:none;background:var(--white);transition:border-color 0.2s}
+.db-search-bar input:focus{border-color:var(--green-mid)}
+.db-search-bar select{padding:12px 18px;border:1.5px solid var(--border);border-radius:30px;font-family:'DM Sans',sans-serif;font-size:14px;background:var(--white);outline:none;cursor:pointer}
+.food-db-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.food-db-card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:20px;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s,border-color 0.2s}
+.food-db-card:hover{transform:translateY(-4px);box-shadow:0 10px 30px var(--shadow);border-color:var(--green-light)}
+.food-db-icon{font-size:2.2rem;margin-bottom:10px}
+.food-db-name{font-size:1.05rem;color:var(--green-deep);margin-bottom:4px}
+.food-db-sanskrit{font-family:'DM Sans',sans-serif;font-size:11px;color:var(--gold);font-style:italic;margin-bottom:10px}
+.food-db-props{display:flex;flex-wrap:wrap;gap:6px}
+.prop-tag{font-family:'DM Sans',sans-serif;font-size:11px;padding:3px 9px;border-radius:10px}
+.prop-rasa{background:#FBF4E5;color:#8B5A1A}
+.prop-guna{background:var(--green-pale);color:var(--green-deep)}
+.prop-dosha{background:#EFF3FB;color:#3A5A8A}
+.food-detail-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:2000;align-items:center;justify-content:center;padding:24px}
+.food-detail-overlay.open{display:flex}
+.food-detail-modal{background:var(--cream);border-radius:22px;max-width:680px;width:100%;max-height:85vh;overflow-y:auto;box-shadow:0 30px 80px rgba(0,0,0,0.3)}
+.modal-header{background:linear-gradient(135deg,var(--green-deep),var(--green-mid));border-radius:22px 22px 0 0;padding:28px 32px;display:flex;justify-content:space-between;align-items:flex-start}
+.modal-close{background:rgba(255,255,255,0.15);border:none;color:white;width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.modal-body{padding:28px 32px}
+.modal-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.modal-section{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:18px}
+.modal-section.full{grid-column:1/-1}
+.modal-section h4{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.modal-section ul{list-style:none}
+.modal-section ul li{font-family:'Lora',serif;font-size:0.88rem;color:var(--text-mid);padding:5px 0;border-bottom:1px solid var(--border)}
+.blog-layout{display:grid;grid-template-columns:1fr 300px;gap:36px}
+.blog-main-card{background:var(--white);border:1px solid var(--border);border-radius:18px;overflow:hidden;cursor:pointer;margin-bottom:24px;transition:box-shadow 0.25s}
+.blog-main-card:hover{box-shadow:0 10px 30px var(--shadow)}
+.blog-thumb-large{height:220px;background:linear-gradient(135deg,var(--green-mid),var(--green-light));display:flex;align-items:center;justify-content:center;font-size:5rem}
+.blog-body{padding:26px 28px}
+.blog-tag{display:inline-block;background:var(--green-pale);color:var(--green-deep);font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;padding:4px 12px;border-radius:12px;margin-bottom:12px;letter-spacing:0.5px;text-transform:uppercase}
+.blog-body h2{font-size:1.3rem;color:var(--green-deep);margin-bottom:10px}
+.blog-body p{font-size:0.92rem;color:var(--text-light);line-height:1.7;margin-bottom:16px}
+.blog-meta{font-family:'DM Sans',sans-serif;font-size:12px;color:var(--text-light)}
+.sidebar-widget{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:22px;margin-bottom:22px}
+.sidebar-widget h4{font-size:0.95rem;color:var(--green-deep);margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--green-pale)}
+.sidebar-item{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);cursor:pointer}
+.sidebar-item:last-child{border-bottom:none}
+.sidebar-item-icon{width:40px;height:40px;background:var(--green-pale);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.sidebar-item-text{font-family:'DM Sans',sans-serif;font-size:12px;color:var(--text-mid);line-height:1.5}
+.sidebar-item-text strong{color:var(--green-deep);font-family:'Playfair Display',serif;font-size:0.88rem}
+.resources-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.resource-card{background:var(--white);border:1px solid var(--border);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:16px;transition:transform 0.2s,box-shadow 0.2s}
+.resource-card:hover{transform:translateY(-5px);box-shadow:0 12px 35px var(--shadow)}
+.resource-icon{width:56px;height:56px;background:linear-gradient(135deg,var(--green-pale),var(--green-ultra));border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;border:1px solid var(--border)}
+.resource-title{font-size:1.05rem;color:var(--green-deep)}
+.resource-desc{font-family:'Lora',serif;font-size:0.88rem;color:var(--text-light);line-height:1.65;flex:1}
+.resource-meta{font-family:'DM Sans',sans-serif;font-size:12px;color:var(--text-light)}
+.download-btn{background:var(--green-deep);color:white;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;padding:10px 20px;border-radius:20px;border:none;cursor:pointer;transition:background 0.2s}
+.download-btn:hover{background:var(--green-mid)}
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.contact-info p{font-size:0.95rem;line-height:1.75;color:var(--text-mid);margin-bottom:28px}
+.contact-details{display:flex;flex-direction:column;gap:16px}
+.contact-item{display:flex;align-items:center;gap:14px;background:var(--white);border:1px solid var(--border);border-radius:12px;padding:16px 20px}
+.contact-item-icon{width:40px;height:40px;background:var(--green-pale);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.contact-item-label{font-family:'DM Sans',sans-serif;font-size:11px;color:var(--text-light)}
+.contact-item-value{font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;color:var(--green-deep)}
+.contact-form{background:var(--white);border:1px solid var(--border);border-radius:20px;padding:36px}
+.form-group{margin-bottom:20px}
+.form-group label{display:block;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;color:var(--text-mid);margin-bottom:7px;letter-spacing:0.3px}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 16px;border:1.5px solid var(--border);border-radius:10px;font-family:'DM Sans',sans-serif;font-size:14px;color:var(--text-dark);background:var(--cream);outline:none;transition:border-color 0.2s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--green-mid)}
+.form-group textarea{height:130px;resize:vertical}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.btn-submit{width:100%;background:linear-gradient(135deg,var(--green-deep),var(--green-mid));color:white;font-family:'DM Sans',sans-serif;font-weight:600;font-size:15px;padding:14px;border-radius:12px;border:none;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;letter-spacing:0.3px}
+.btn-submit:hover{transform:translateY(-2px);box-shadow:0 8px 25px var(--shadow)}
+footer{background:var(--green-deep);color:rgba(255,255,255,0.7);padding:60px 24px 0}
+.footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px}
+.footer-brand p{font-family:'Lora',serif;font-size:0.88rem;line-height:1.75;color:rgba(255,255,255,0.6);margin-top:14px;max-width:280px}
+.footer-col h5{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold-light);margin-bottom:16px}
+.footer-col ul{list-style:none}
+.footer-col ul li{font-family:'DM Sans',sans-serif;font-size:13px;padding:5px 0;cursor:pointer;transition:color 0.2s}
+.footer-col ul li:hover{color:white}
+.footer-divider{border-color:rgba(255,255,255,0.1);margin:0}
+.footer-bottom{max-width:1200px;margin:0 auto;padding:20px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.footer-bottom p{font-family:'DM Sans',sans-serif;font-size:12px}
+.footer-links{display:flex;gap:20px}
+.footer-links a{font-family:'DM Sans',sans-serif;font-size:12px;color:rgba(255,255,255,0.5);cursor:pointer;transition:color 0.2s}
+.footer-links a:hover{color:white}
+.footer-disclaimer{max-width:1200px;margin:0 auto;padding:16px 0 24px;border-top:1px solid rgba(255,255,255,0.08);font-family:'DM Sans',sans-serif;font-size:11px;color:rgba(255,255,255,0.4);line-height:1.65}
+.scroll-top{position:fixed;bottom:28px;right:28px;width:44px;height:44px;background:var(--green-deep);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 16px var(--shadow);font-size:18px;transition:transform 0.2s;z-index:500}
+.scroll-top:hover{transform:translateY(-3px)}
+.mobile-menu{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:1500}
+.mobile-menu.open{display:block}
+.mobile-menu-inner{background:white;width:280px;height:100%;padding:24px;overflow-y:auto}
+.mobile-nav-item{display:block;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:500;color:var(--text-dark);padding:14px 0;border-bottom:1px solid var(--border);cursor:pointer}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.fade-up{animation:fadeUp 0.55s ease forwards}
+.fade-up-2{animation:fadeUp 0.55s 0.1s ease forwards;opacity:0}
+.fade-up-3{animation:fadeUp 0.55s 0.2s ease forwards;opacity:0}
+.fade-up-4{animation:fadeUp 0.55s 0.3s ease forwards;opacity:0}
+@media(max-width:900px){.hero-inner{grid-template-columns:1fr}.hero-visual{display:none}.about-grid{grid-template-columns:1fr}.dosha-content.active{grid-template-columns:1fr}.blog-layout{grid-template-columns:1fr}.contact-layout{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}.food-lists{grid-template-columns:1fr}.modal-grid{grid-template-columns:1fr}}
+@media(max-width:640px){.nav-links{display:none}.hamburger{display:flex;align-items:center;justify-content:center}.nav-search{display:none}.newsletter-form{flex-direction:column}.footer-grid{grid-template-columns:1fr;gap:28px}.footer-bottom{flex-direction:column;text-align:center}.form-row{grid-template-columns:1fr}.food-cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="topbar">🌿 Educational content only — not medical advice. Always consult a qualified Ayurvedic practitioner for health concerns.</div>
+<nav>
+  <div class="nav-inner">
+    <div class="logo" onclick="showPage('home')">
+      <div class="logo-icon">🌿</div>
+      <div>
+        <div class="logo-name">AyurFood Wisdom</div>
+        <span class="logo-sub">Classical Texts · Modern Living</span>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><span class="active" onclick="showPage('home')">Home</span></li>
+      <li><span onclick="showPage('about')">About</span></li>
+      <li><span onclick="showPage('guidelines')">Food Guidelines</span></li>
+      <li><span onclick="showPage('dosha')">Dosha Guide</span></li>
+      <li><span onclick="showPage('database')">Food Database</span></li>
+      <li><span onclick="showPage('blog')">Blog</span></li>
+      <li><span onclick="showPage('resources')">Resources</span></li>
+      <li><span onclick="showPage('contact')">Contact</span></li>
+    </ul>
+    <div class="nav-search">
+      <span>🔍</span>
+      <input type="text" placeholder="Search foods, articles..." id="globalSearch" oninput="handleSearch(this.value)">
+    </div>
+    <button class="hamburger" onclick="toggleMobileMenu()">☰</button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu" onclick="closeMobileMenuBg(event)">
+  <div class="mobile-menu-inner">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;">
+      <strong style="font-family:'Playfair Display',serif;color:var(--green-deep);font-size:1.1rem;">Menu</strong>
+      <button onclick="toggleMobileMenu()" style="background:none;border:none;font-size:1.5rem;cursor:pointer;">✕</button>
+    </div>
+    <span class="mobile-nav-item" onclick="showPage('home');toggleMobileMenu()">🏠 Home</span>
+    <span class="mobile-nav-item" onclick="showPage('about');toggleMobileMenu()">📖 About</span>
+    <span class="mobile-nav-item" onclick="showPage('guidelines');toggleMobileMenu()">🥗 Food Guidelines</span>
+    <span class="mobile-nav-item" onclick="showPage('dosha');toggleMobileMenu()">☯ Dosha Guide</span>
+    <span class="mobile-nav-item" onclick="showPage('database');toggleMobileMenu()">🔎 Food Database</span>
+    <span class="mobile-nav-item" onclick="showPage('blog');toggleMobileMenu()">✍️ Blog</span>
+    <span class="mobile-nav-item" onclick="showPage('resources');toggleMobileMenu()">📥 Resources</span>
+    <span class="mobile-nav-item" onclick="showPage('contact');toggleMobileMenu()">✉️ Contact</span>
+  </div>
+</div>
+
+<!-- HOME PAGE -->
+<div class="page active" id="page-home">
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge fade-up">🌿 Classical Ayurvedic Knowledge</div>
+      <h1 class="fade-up-2"><em>Ancient Ayurvedic Wisdom</em><br>for Modern Healthy Living</h1>
+      <p class="hero-desc fade-up-3">We decode original Sanskrit classics — Charaka Samhita, Ashtanga Hridaya, Sushruta Samhita — and translate their timeless food and lifestyle guidance into clear, actionable modern health advice.</p>
+      <div class="hero-buttons fade-up-4">
+        <button class="btn-primary" onclick="showPage('guidelines')">Explore Food Guidelines →</button>
+        <button class="btn-outline" onclick="showPage('dosha')">Find Your Dosha Type</button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-stats">
+        <div class="stat-card"><div class="stat-number">5,000+</div><div class="stat-label">Years of Wisdom</div></div>
+        <div class="stat-card"><div class="stat-number">3</div><div class="stat-label">Classical Texts Decoded</div></div>
+        <div class="stat-card"><div class="stat-number">200+</div><div class="stat-label">Foods in Database</div></div>
+        <div class="stat-card"><div class="stat-number">100%</div><div class="stat-label">Source-Referenced</div></div>
+      </div>
+      <div class="hero-sources">
+        <div class="hero-sources-title">Primary Classical Sources</div>
+        <div class="source-list">
+          <span class="source-tag">Charaka Samhita</span><span class="source-tag">Ashtanga Hridaya</span><span class="source-tag">Sushruta Samhita</span><span class="source-tag">Bhavaprakasha</span><span class="source-tag">Dhanvantari Nighantu</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div style="max-width:1200px;margin:28px auto;padding:0 24px;">
+  <div class="ad-placeholder ad-banner">📢 Google AdSense — Leaderboard Ad (728×90) — Placeholder</div>
+</div>
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Browse by Topic</div>
+      <h2 class="section-title">Explore Classical Ayurvedic Wisdom</h2>
+      <p class="section-sub">From ancient Sanskrit shlokas to your dinner table — we bridge 5,000 years of nutritional knowledge.</p>
+    </div>
+    <div class="category-grid">
+      <div class="cat-card" onclick="showPage('guidelines')"><span class="cat-icon">🥗</span><div class="cat-name">Food Guidelines</div><div class="cat-desc">What to eat, when to eat, and how to eat according to classical texts</div></div>
+      <div class="cat-card" onclick="showPage('dosha')"><span class="cat-icon">☯</span><div class="cat-name">Dosha-Based Diet</div><div class="cat-desc">Personalized eating plans for Vata, Pitta, and Kapha body types</div></div>
+      <div class="cat-card" onclick="showPage('database')"><span class="cat-icon">🔎</span><div class="cat-name">Food Database</div><div class="cat-desc">Ayurvedic properties of 200+ foods, combinations, and timing</div></div>
+      <div class="cat-card" onclick="showPage('guidelines')"><span class="cat-icon">🌞</span><div class="cat-name">Seasonal Eating</div><div class="cat-desc">Ritucharya — seasonal diet adjustments for optimal health</div></div>
+      <div class="cat-card" onclick="showPage('blog')"><span class="cat-icon">🔥</span><div class="cat-name">Digestive Health</div><div class="cat-desc">Agni (digestive fire) — the cornerstone of Ayurvedic nutrition</div></div>
+      <div class="cat-card" onclick="showPage('resources')"><span class="cat-icon">📥</span><div class="cat-name">Free Resources</div><div class="cat-desc">Downloadable charts, guides, and seasonal diet plans</div></div>
+    </div>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Latest From the Blog</div>
+      <h2 class="section-title">Recent Articles & Guides</h2>
+    </div>
+    <div class="articles-grid">
+      <div class="article-card" onclick="showPage('blog')">
+        <div class="article-thumb" style="background:linear-gradient(135deg,#2E6B2E,#4A8C3F);">🍯<div class="article-thumb-overlay"></div><span class="article-tag">FOOD RULES</span></div>
+        <div class="article-body">
+          <div class="article-meta">June 15, 2025 · 8 min read</div>
+          <h3 class="article-title">Why Charaka Samhita Says Never Mix Milk and Salt</h3>
+          <p class="article-excerpt">The ancient text devotes an entire chapter to Viruddha Ahara — incompatible food combinations that create toxins in the body.</p>
+          <div class="article-readmore">Read Article →</div>
+        </div>
+      </div>
+      <div class="article-card" onclick="showPage('blog')">
+        <div class="article-thumb" style="background:linear-gradient(135deg,#3A7A5A,#5AAA7A);">🌅<div class="article-thumb-overlay"></div><span class="article-tag">DAILY ROUTINE</span></div>
+        <div class="article-body">
+          <div class="article-meta">June 10, 2025 · 6 min read</div>
+          <h3 class="article-title">Dinacharya: The Perfect Ayurvedic Morning Routine from Ashtanga Hridaya</h3>
+          <p class="article-excerpt">Ashtanga Hridaya's Sutrasthana chapter outlines a detailed morning routine aligned with nature's biological rhythms.</p>
+          <div class="article-readmore">Read Article →</div>
+        </div>
+      </div>
+      <div class="article-card" onclick="showPage('blog')">
+        <div class="article-thumb" style="background:linear-gradient(135deg,#7A5A2E,#C4913A);">🍂<div class="article-thumb-overlay"></div><span class="article-tag">SEASONAL DIET</span></div>
+        <div class="article-body">
+          <div class="article-meta">June 5, 2025 · 7 min read</div>
+          <h3 class="article-title">Ritucharya: Eating for Each Season According to Classical Texts</h3>
+          <p class="article-excerpt">Classical Ayurveda divides the year into six seasons, each requiring specific dietary adjustments to maintain doshic balance.</p>
+          <div class="article-readmore">Read Article →</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Why Ayurvedic Eating</div>
+      <h2 class="section-title">Benefits of Ayurvedic Nutrition</h2>
+      <p class="section-sub">Based on classical Ayurvedic principles validated over thousands of years of practice.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card"><span class="benefit-icon">🔥</span><div class="benefit-title">Optimizes Digestive Fire (Agni)</div><p class="benefit-text">Classical texts place Agni — the digestive intelligence — at the center of all health. Proper Ayurvedic eating habits kindle this fire rather than extinguish it.</p></div>
+      <div class="benefit-card"><span class="benefit-icon">⚖️</span><div class="benefit-title">Balances Your Unique Constitution</div><p class="benefit-text">Ayurvedic nutrition is personalized. Unlike generic diets, it matches food recommendations to your individual Prakriti and current Vikriti (imbalance).</p></div>
+      <div class="benefit-card"><span class="benefit-icon">🌿</span><div class="benefit-title">Prevents Ama (Toxin) Buildup</div><p class="benefit-text">Charaka identifies improper food combinations as a primary cause of chronic disease. Learning Viruddha Ahara prevents long-term toxic accumulation.</p></div>
+      <div class="benefit-card"><span class="benefit-icon">🧠</span><div class="benefit-title">Enhances Mental Clarity (Ojas)</div><p class="benefit-text">Classical texts describe Ojas as the finest product of digestion — the essence that supports immunity, vitality, and mental peace.</p></div>
+      <div class="benefit-card"><span class="benefit-icon">🌙</span><div class="benefit-title">Aligns with Natural Rhythms</div><p class="benefit-text">Ayurvedic eating follows daily (Dinacharya) and seasonal (Ritucharya) cycles — bringing your body into harmony with nature's rhythms for lasting wellness.</p></div>
+      <div class="benefit-card"><span class="benefit-icon">🌱</span><div class="benefit-title">Rooted in 5,000 Years of Practice</div><p class="benefit-text">Unlike modern diet trends, these principles come from continuously practiced medical traditions documented in Sanskrit texts that have stood the test of millennia.</p></div>
+    </div>
+  </div>
+</section>
+<section class="section section-gold" style="padding-top:40px;padding-bottom:40px;">
+  <div class="container" style="display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;">
+    <div style="flex:1;min-width:280px;">
+      <div class="section-label">Recommended Resources</div>
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--green-deep);margin-bottom:18px;">Affiliate Product Suggestions</h3>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;text-align:center;"><div style="font-size:2rem;margin-bottom:8px;">📚</div><div style="font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;color:var(--green-deep);">Charaka Samhita (English Translation)</div><div style="font-family:'DM Sans',sans-serif;font-size:11px;color:var(--text-light);margin-top:4px;">Affiliate Link Placeholder</div></div>
+        <div style="background:white;border:1px solid var(--border);border-radius:12px;padding:16px;text-align:center;"><div style="font-size:2rem;margin-bottom:8px;">🌿</div><div style="font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;color:var(--green-deep);">Organic Ayurvedic Herb Kit</div><div style="font-family:'DM Sans',sans-serif;font-size:11px;color:var(--text-light);margin-top:4px;">Affiliate Link Placeholder</div></div>
+      </div>
+    </div>
+    <div style="width:300px;flex-shrink:0;"><div class="ad-placeholder ad-square">📢 Google AdSense<br>Square Ad (300×250)<br>Placeholder</div></div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="newsletter-box">
+      <h2 class="newsletter-title">Get Weekly Ayurvedic Wisdom in Your Inbox</h2>
+      <p class="newsletter-sub">Decoded shlokas, seasonal diet tips, and practical food guidance — delivered every week.</p>
+      <div class="newsletter-form"><input type="email" placeholder="Enter your email address"><button class="btn-gold">Subscribe Free →</button></div>
+      <p class="newsletter-privacy">🔒 No spam, ever. Unsubscribe anytime. Join 12,000+ wellness seekers.</p>
+    </div>
+  </div>
+</section>
+</div><!-- /HOME -->
+
+<!-- ABOUT PAGE -->
+<div class="page" id="page-about">
+<div class="page-hero"><div class="breadcrumb"><a onclick="showPage('home')">Home</a> / <span>About</span></div><h1>About AyurFood Wisdom</h1><p>Our mission to decode 5,000-year-old Sanskrit texts and bring their nutritional wisdom into modern, accessible guidance.</p></div>
+<section class="section">
+  <div class="container about-grid">
+    <div>
+      <div class="section-label">Our Mission</div>
+      <h2 class="section-title" style="text-align:left;margin-bottom:22px;">Bridging Ancient Knowledge and Modern Life</h2>
+      <div class="mission-card"><h3>📜 Decoding Original Classical Texts</h3><p>AyurFood Wisdom is dedicated to reading, studying, and translating the most authoritative classical Ayurvedic texts — including Charaka Samhita, Ashtanga Hridaya, Sushruta Samhita, and Bhavaprakasha — and presenting their nutritional guidance in clear, modern English. We do not rely on secondary or popularized sources.</p></div>
+      <div class="mission-card"><h3>🌍 For a Global Audience</h3><p>We serve health-conscious readers in the USA, UK, Canada, Australia, Germany, and beyond — people who are curious about natural health, want to understand what they eat, and are seeking guidance rooted in a proven, systematic tradition of medicine.</p></div>
+      <div class="mission-card"><h3>🎓 Educational Purpose</h3><p>Every article, food guide, and resource on this site is created for educational and informational purposes. We cite the specific textual source, chapter, and verse where possible, so readers can verify and deepen their study independently.</p></div>
+      <div class="disclaimer-box"><h4>⚠️ Important Disclaimer</h4><p>All content on AyurFood Wisdom is for <strong>educational and informational purposes only</strong> and does not constitute medical advice, diagnosis, or treatment. Ayurveda is a traditional system of medicine — its principles may complement, but should never replace, advice from qualified healthcare professionals. Always consult a licensed physician or certified Ayurvedic practitioner before making health decisions.</p></div>
+    </div>
+    <div>
+      <div class="section-label">Classical Sources We Study</div>
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--green-deep);margin-bottom:28px;">Our Primary Textual Sources</h3>
+      <div class="timeline">
+        <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">~700 BCE – 200 CE</div><div class="timeline-text"><strong>Charaka Samhita</strong> — The foundational text of Ayurvedic internal medicine. Contains extensive guidance on diet (Ahara), digestion (Agni), and food incompatibilities (Viruddha Ahara) across 120 chapters.</div></div>
+        <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">~600 BCE</div><div class="timeline-text"><strong>Sushruta Samhita</strong> — Primarily a surgical text, but contains important nutritional guidance on post-surgical diets, seasonal eating, and the six tastes (Shad Rasa).</div></div>
+        <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">~7th Century CE</div><div class="timeline-text"><strong>Ashtanga Hridaya</strong> by Vagbhata — A systematic compilation of Ayurvedic knowledge. Its Sutrasthana chapters on Dinacharya and Ritucharya are primary sources for our lifestyle guides.</div></div>
+        <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">~16th Century CE</div><div class="timeline-text"><strong>Bhavaprakasha Nighantu</strong> by Bhavamisra — An encyclopedic materia medica listing hundreds of foods, herbs, and their Ayurvedic properties. Central to our Food Database.</div></div>
+        <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">~12th Century CE</div><div class="timeline-text"><strong>Dhanvantari Nighantu</strong> — An important reference for food classification by rasa (taste), guna (quality), virya (potency), and vipaka (post-digestive effect).</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- FOOD GUIDELINES PAGE -->
+<div class="page" id="page-guidelines">
+<div class="page-hero"><div class="breadcrumb"><a onclick="showPage('home')">Home</a> / <span>Food Guidelines</span></div><h1>Ayurvedic Food Guidelines</h1><p>Classical principles for what to eat, what to avoid, and how food combinations affect your health — translated from original Sanskrit sources.</p></div>
+<section class="section">
+  <div class="container">
+    <div class="guideline-tabs">
+      <button class="tab-btn active" onclick="showTab('gl','what-eat',this)">🥗 What to Eat</button>
+      <button class="tab-btn" onclick="showTab('gl','combinations',this)">⚗️ Food Combinations</button>
+      <button class="tab-btn" onclick="showTab('gl','seasonal',this)">🌞 Seasonal Eating</button>
+      <button class="tab-btn" onclick="showTab('gl','digestive',this)">🔥 Digestive Health</button>
+      <button class="tab-btn" onclick="showTab('gl','timing',this)">⏰ Meal Timing</button>
+    </div>
+    <div class="tab-content gl active" id="gl-what-eat">
+      <div class="guideline-block">
+        <h3>🌾 The Six Tastes — Shad Rasa</h3>
+        <span class="source-cite">Source: Charaka Samhita, Sutrasthana, Chapter 26 (Atreyabhadrakapiya Adhyaya)</span>
+        <p style="font-family:'Lora',serif;font-size:0.95rem;color:var(--text-mid);line-height:1.8;margin-bottom:16px;">Classical Ayurveda classifies all foods into six tastes (Rasa): Sweet (Madhura), Sour (Amla), Salty (Lavana), Pungent (Katu), Bitter (Tikta), and Astringent (Kashaya). A balanced meal should include all six tastes to ensure complete nutritional and doshic satisfaction.</p>
+        <div class="food-lists">
+          <div class="food-list-good"><div class="food-list-title">✓ Include Daily</div><ul><li>Freshly cooked warm meals (not reheated)</li><li>Seasonal, locally grown vegetables</li><li>Whole grains — rice, barley, wheat</li><li>Cooked lentils and legumes (well-spiced)</li><li>Ghee (clarified butter) — promotes Agni</li><li>Fresh ginger, cumin, turmeric as digestive spices</li><li>Warm water or herbal teas between meals</li><li>Ripe, sweet fruits — eaten alone, not with meals</li></ul></div>
+          <div class="food-list-bad"><div class="food-list-title">✕ Minimize or Avoid</div><ul><li>Cold, refrigerated, or frozen foods</li><li>Processed and packaged foods</li><li>Leftovers (especially over 24 hours old)</li><li>Eating when not hungry (overrides Agni)</li><li>Eating while distracted (TV, phones)</li><li>Drinking cold water with meals</li><li>Raw foods in excess (hard to digest)</li><li>Eating at irregular times</li></ul></div>
+        </div>
+      </div>
+      <div class="guideline-block">
+        <h3>🏺 Pathya (Beneficial Foods) According to Charaka</h3>
+        <span class="source-cite">Source: Charaka Samhita, Sutrasthana, Chapter 27 (Annapanavidhi Adhyaya)</span>
+        <p style="font-family:'Lora',serif;font-size:0.95rem;color:var(--text-mid);line-height:1.8;">Charaka devotes an entire chapter to the classification of beneficial foods. He identifies old rice (Purana Shali), moong dal (Mudga), rock salt (Saindhava Lavana), gooseberry (Amalaki), and ghee (Ghrita) as universally beneficial foods suitable for all constitutions — the five pillars of the Ayurvedic daily diet.</p>
+      </div>
+    </div>
+    <div class="tab-content gl" id="gl-combinations">
+      <div class="guideline-block">
+        <h3>⚗️ Viruddha Ahara — Incompatible Food Combinations</h3>
+        <span class="source-cite">Source: Charaka Samhita, Sutrasthana, Chapter 26; Ashtanga Hridaya, Sutrasthana, Chapter 7</span>
+        <p style="font-family:'Lora',serif;font-size:0.95rem;color:var(--text-mid);line-height:1.8;margin-bottom:20px;">Viruddha Ahara is one of Charaka's most significant contributions to nutritional science. When opposing properties combine in the digestive system, they generate Ama (undigested metabolic toxins) linked to chronic disease.</p>
+        <div class="food-lists" style="grid-template-columns:1fr;">
+          <div class="food-list-bad"><div class="food-list-title" style="color:#8B1A1A;">⚠️ Classically Prohibited Combinations (Viruddha Ahara)</div><ul><li>🥛 Milk + Fish — opposing properties; promotes skin disorders according to classical texts</li><li>🥛 Milk + Salt — transforms milk protein structure; considered toxic combination</li><li>🥛 Milk + Sour fruits — curdles milk in stomach; severely disrupts digestion</li><li>🍯 Honey + Ghee in equal amounts by weight — specifically prohibited in Charaka</li><li>🍯 Heated honey — above body temperature becomes Ama (metabolic toxin)</li><li>🥛 Milk + Radish — creates excess mucus and fermentation in gut</li><li>🐟 Fish + Any dairy — opposing Vipaka; creates digestive confusion</li><li>🥣 Curd (yogurt) at night — increases Kapha, blocks body channels</li><li>🍌 Banana + Milk — heavy combination, creates digestive congestion</li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-content gl" id="gl-seasonal">
+      <div class="guideline-block">
+        <h3>🌸 Vasanta (Spring) — Kapha Pacification</h3>
+        <span class="source-cite">Source: Ashtanga Hridaya, Sutrasthana, Chapter 3 (Ritucharya Adhyaya)</span>
+        <div class="food-lists">
+          <div class="food-list-good"><div class="food-list-title">✓ Spring Foods</div><ul><li>Light, dry, bitter foods</li><li>Barley, old wheat, honey</li><li>Pungent spices — ginger, pepper</li><li>Leafy greens and bitter vegetables</li></ul></div>
+          <div class="food-list-bad"><div class="food-list-title">✕ Avoid in Spring</div><ul><li>Heavy, oily, sweet foods</li><li>Cold foods and drinks</li><li>Excess dairy</li><li>Daytime sleeping</li></ul></div>
+        </div>
+      </div>
+      <div class="guideline-block">
+        <h3>☀️ Grishma (Summer) — Pitta Pacification</h3>
+        <span class="source-cite">Source: Ashtanga Hridaya, Sutrasthana, Chapter 3</span>
+        <div class="food-lists">
+          <div class="food-list-good"><div class="food-list-title">✓ Summer Foods</div><ul><li>Sweet, cool, liquid-rich foods</li><li>Rice with ghee and milk</li><li>Coconut water, rose water drinks</li><li>Sweet fruits — melons, grapes, pomegranate</li></ul></div>
+          <div class="food-list-bad"><div class="food-list-title">✕ Avoid in Summer</div><ul><li>Pungent, sour, salty foods in excess</li><li>Fermented foods and alcohol</li><li>Excessive physical exertion midday</li><li>Sun exposure between 10am–2pm</li></ul></div>
+        </div>
+      </div>
+      <div class="guideline-block">
+        <h3>🍂 Hemanta/Shishira (Winter) — Nourishment Season</h3>
+        <span class="source-cite">Source: Ashtanga Hridaya, Sutrasthana, Chapter 3</span>
+        <div class="food-lists">
+          <div class="food-list-good"><div class="food-list-title">✓ Winter Foods</div><ul><li>Sweet, sour, oily, warm foods</li><li>Sesame, urad dal, wheat, root vegetables</li><li>Warm soups and stews with ghee</li><li>Milk with warming spices (Ashwagandha milk)</li></ul></div>
+          <div class="food-list-bad"><div class="food-list-title">✕ Avoid in Winter</div><ul><li>Light, dry, cold foods</li><li>Extended fasting periods</li><li>Excessive raw salads</li><li>Cold beverages and ice cream</li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-content gl" id="gl-digestive">
+      <div class="guideline-block">
+        <h3>🔥 Agni — The Digestive Intelligence</h3>
+        <span class="source-cite">Source: Charaka Samhita, Chikitsasthana, Chapter 15 (Grahanidosha Chikitsa)</span>
+        <p style="font-family:'Lora',serif;font-size:0.95rem;color:var(--text-mid);line-height:1.8;margin-bottom:20px;">Charaka states that Agni alone is the primary cause of both disease and health. There are four states of Agni: Sama (balanced), Vishama (irregular), Tikshna (sharp/excessive), and Manda (sluggish/weak). All digestive complaints arise from Agni imbalance.</p>
+        <div class="food-lists">
+          <div class="food-list-good"><div class="food-list-title">✓ Foods That Strengthen Agni</div><ul><li>Ginger (Sunthi) — particularly before meals with rock salt</li><li>Long pepper (Pippali) with honey — classical Agni remedy</li><li>Rock salt (Saindhava) in small amounts</li><li>Buttermilk (Takra) after lunch — aids protein digestion</li><li>Warm water throughout the day</li><li>Cumin, coriander, fennel teas after meals</li></ul></div>
+          <div class="food-list-bad"><div class="food-list-title">✕ Foods That Weaken Agni</div><ul><li>Ice cold water with meals — extinguishes digestive fire</li><li>Excess raw vegetables and salads</li><li>Overeating — Charaka says fill stomach only 3/4</li><li>Eating before previous meal has digested</li><li>Incompatible food combinations (Viruddha)</li><li>Sleeping immediately after eating</li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-content gl" id="gl-timing">
+      <div class="guideline-block">
+        <h3>⏰ Kala (Timing) — When to Eat According to Ayurveda</h3>
+        <span class="source-cite">Source: Ashtanga Hridaya, Sutrasthana, Chapter 8 (Matrasitiyam Adhyaya)</span>
+        <p style="font-family:'Lora',serif;font-size:0.95rem;color:var(--text-mid);line-height:1.8;margin-bottom:20px;">Ashtanga Hridaya gives precise guidance on meal timing aligned with the Tridosha cycle of the day — Kapha time (dawn to 10am), Pitta time (10am–2pm), and Vata time (2pm–6pm).</p>
+        <div style="background:var(--white);border:1px solid var(--border);border-radius:14px;overflow:hidden;overflow-x:auto;">
+          <table style="width:100%;border-collapse:collapse;font-family:'DM Sans',sans-serif;font-size:14px;min-width:500px;">
+            <thead><tr style="background:var(--green-pale);"><th style="padding:14px 18px;text-align:left;color:var(--green-deep);">Meal</th><th style="padding:14px 18px;text-align:left;color:var(--green-deep);">Ideal Time</th><th style="padding:14px 18px;text-align:left;color:var(--green-deep);">Classical Guidance</th><th style="padding:14px 18px;text-align:left;color:var(--green-deep);">Food Type</th></tr></thead>
+            <tbody>
+              <tr style="border-bottom:1px solid var(--border);"><td style="padding:14px 18px;font-weight:600;color:var(--green-deep);">🌅 Breakfast</td><td style="padding:14px 18px;color:var(--text-mid);">7am – 9am</td><td style="padding:14px 18px;color:var(--text-mid);">Light, warming foods to kindle Agni</td><td style="padding:14px 18px;color:var(--text-mid);">Warm porridge, soaked fruits, herbal tea</td></tr>
+              <tr style="border-bottom:1px solid var(--border);"><td style="padding:14px 18px;font-weight:600;color:var(--green-deep);">☀️ Lunch</td><td style="padding:14px 18px;color:var(--text-mid);">12pm – 1:30pm</td><td style="padding:14px 18px;color:var(--text-mid);">Largest meal — peak Pitta/digestive fire</td><td style="padding:14px 18px;color:var(--text-mid);">Full cooked meal with all six tastes</td></tr>
+              <tr><td style="padding:14px 18px;font-weight:600;color:var(--green-deep);">🌙 Dinner</td><td style="padding:14px 18px;color:var(--text-mid);">6pm – 7:30pm</td><td style="padding:14px 18px;color:var(--text-mid);">Light meal — Agni diminishes at dusk</td><td style="padding:14px 18px;color:var(--text-mid);">Soups, khichdi, steamed vegetables</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- DOSHA PAGE -->
+<div class="page" id="page-dosha">
+<div class="page-hero"><div class="breadcrumb"><a onclick="showPage('home')">Home</a> / <span>Dosha-Based Diet</span></div><h1>Dosha-Based Diet Guide</h1><p>Understand your Prakriti and discover the foods that balance your unique constitution — based on classical Ayurvedic texts.</p></div>
+<section class="section">
+  <div class="container">
+    <div class="dosha-selector">
+      <button class="dosha-btn vata active" onclick="showDosha('vata',this)">🌬️ Vata</button>
+      <button class="dosha-btn pitta" onclick="showDosha('pitta',this)">🔥 Pitta</button>
+      <button class="dosha-btn kapha" onclick="showDosha('kapha',this)">🌊 Kapha</button>
+    </div>
+    <div class="dosha-content active" id="dosha-vata">
+      <div class="dosha-profile">
+        <div class="dosha-symbol">🌬️</div>
+        <h2 class="dosha-name">Vata Dosha</h2>
+        <div class="dosha-element">Air + Ether Elements</div>
+        <div class="dosha-traits"><span class="dosha-trait">Light</span><span class="dosha-trait">Dry</span><span class="dosha-trait">Cold</span><span class="dosha-trait">Mobile</span><span class="dosha-trait">Subtle</span></div>
+        <p style="font-family:'Lora',serif;font-size:0.88rem;color:var(--text-mid);line-height:1.7;text-align:left;">Vata governs all movement — breathing, circulation, nerve impulses, and elimination. When balanced: creativity and clarity. When aggravated: anxiety, dryness, insomnia, and digestive irregularity.</p>
+      </div>
+      <div class="dosha-detail">
+        <h3>🥗 Dietary Principles for Vata Balance</h3>
+        <p style="font-family:'Lora',serif;font-size:0.9rem;color:var(--text-mid);line-height:1.75;margin-bottom:20px;"><em>Source: Charaka Samhita, Sutrasthana Ch. 26; Ashtanga Hridaya, Sutrasthana Ch. 1</em><br><br>Vata is balanced by foods that are warm, oily, heavy, sweet, sour, and salty. Cold, dry, light, and raw foods increase Vata and should be minimized.</p>
+        <div class="food-cols">
+          <div class="food-col favor"><h4>✓ Favor These Foods</h4><ul><li>Warm, cooked grains — rice, oats</li><li>Root vegetables — sweet potato, carrot</li><li>Sweet ripe fruits — banana, mango, dates</li><li>Warm milk with cardamom and ghee</li><li>Mung dal soup — well-cooked</li><li>Sesame oil for cooking</li><li>Soaked nuts and seeds</li><li>Warming spices — ginger, cumin, cinnamon</li></ul></div>
+          <div class="food-col avoid"><h4>✕ Avoid or Minimize</h4><ul><li>Raw salads and cold foods</li><li>Dry crackers and dry cereals</li><li>Bitter greens in excess</li><li>Caffeine and carbonated drinks</li><li>Frozen or refrigerated foods</li><li>Uncooked legumes</li><li>Irregular meal times</li><li>Eating on the go or while stressed</li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="dosha-content" id="dosha-pitta">
+      <div class="dosha-profile">
+        <div class="dosha-symbol">🔥</div>
+        <h2 class="dosha-name">Pitta Dosha</h2>
+        <div class="dosha-element">Fire + Water Elements</div>
+        <div class="dosha-traits"><span class="dosha-trait">Hot</span><span class="dosha-trait">Sharp</span><span class="dosha-trait">Light</span><span class="dosha-trait">Oily</span><span class="dosha-trait">Intense</span></div>
+        <p style="font-family:'Lora',serif;font-size:0.88rem;color:var(--text-mid);line-height:1.7;text-align:left;">Pitta governs transformation — digestion, metabolism, and intelligence. Balanced: sharp intellect and warmth. Excess: inflammation, anger, acid reflux, and skin rashes.</p>
+      </div>
+      <div class="dosha-detail">
+        <h3>🥗 Dietary Principles for Pitta Balance</h3>
+        <p style="font-family:'Lora',serif;font-size:0.9rem;color:var(--text-mid);line-height:1.75;margin-bottom:20px;"><em>Source: Charaka Samhita, Sutrasthana Ch. 26; Ashtanga Hridaya, Sutrasthana Ch. 1</em><br><br>Pitta is balanced by sweet, bitter, and astringent tastes — foods that are cool, heavy, and dry. Avoid hot, pungent, sour, and salty foods.</p>
+        <div class="food-cols">
+          <div class="food-col favor"><h4>✓ Favor These Foods</h4><ul><li>Sweet, ripe fruits — grapes, pears, melons</li><li>Cooling vegetables — cucumber, zucchini</li><li>Basmati rice, wheat, oats</li><li>Coconut — oil, water, milk</li><li>Coriander, fennel, mint</li><li>Sweet dairy — milk, ghee</li><li>Mung beans, split peas</li><li>Aloe vera juice</li></ul></div>
+          <div class="food-col avoid"><h4>✕ Avoid or Minimize</h4><ul><li>Hot, spicy, and pungent foods</li><li>Sour fruits — lemons, grapefruit</li><li>Tomatoes, chilis, and vinegar</li><li>Alcohol and coffee</li><li>Red meat in excess</li><li>Fermented and aged foods</li><li>Excessive salt</li><li>Skipping meals</li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="dosha-content" id="dosha-kapha">
+      <div class="dosha-profile">
+        <div class="dosha-symbol">🌊</div>
+        <h2 class="dosha-name">Kapha Dosha</h2>
+        <div class="dosha-element">Earth + Water Elements</div>
+        <div class="dosha-traits"><span class="dosha-trait">Heavy</span><span class="dosha-trait">Cold</span><span class="dosha-trait">Oily</span><span class="dosha-trait">Slow</span><span class="dosha-trait">Stable</span></div>
+        <p style="font-family:'Lora',serif;font-size:0.88rem;color:var(--text-mid);line-height:1.7;text-align:left;">Kapha provides structure and stability. Balanced: strength and compassion. Excess: weight gain, lethargy, congestion, and excessive sleep.</p>
+      </div>
+      <div class="dosha-detail">
+        <h3>🥗 Dietary Principles for Kapha Balance</h3>
+        <p style="font-family:'Lora',serif;font-size:0.9rem;color:var(--text-mid);line-height:1.75;margin-bottom:20px;"><em>Source: Charaka Samhita, Sutrasthana Ch. 26; Ashtanga Hridaya, Sutrasthana Ch. 1</em><br><br>Kapha is balanced by pungent, bitter, and astringent tastes. Favor light, warm, and dry foods. Minimize heavy, oily, sweet, cold, and salty foods.</p>
+        <div class="food-cols">
+          <div class="food-col favor"><h4>✓ Favor These Foods</h4><ul><li>Light grains — barley, millet, corn</li><li>Most vegetables — especially bitter ones</li><li>Legumes — lentils, chickpeas</li><li>Pungent spices — black pepper, ginger</li><li>Honey (small amounts, never heated)</li><li>Astringent fruits — pomegranate, apple</li><li>Herbal teas, warm water</li><li>Light, dry cooking methods</li></ul></div>
+          <div class="food-col avoid"><h4>✕ Avoid or Minimize</h4><ul><li>Heavy sweets and desserts</li><li>Dairy — especially cheese, ice cream</li><li>Deep-fried foods</li><li>Cold drinks and frozen foods</li><li>Red meat and fatty foods</li><li>Wheat and rice in excess</li><li>Daytime sleeping</li><li>Overeating (most critical for Kapha)</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- FOOD DATABASE PAGE -->
+<div class="page" id="page-database">
+<div class="page-hero"><div class="breadcrumb"><a onclick="showPage('home')">Home</a> / <span>Food Database</span></div><h1>Ayurvedic Food Database</h1><p>Search 200+ foods with their classical Ayurvedic properties, good and bad combinations, best times to eat, and seasonal guidance.</p></div>
+<section class="section">
+  <div class="container">
+    <div class="db-search-bar">
+      <input type="text" placeholder="🔍 Search foods — e.g., turmeric, ghee, rice, ginger..." id="dbSearch" oninput="filterFoods(this.value)">
+      <select id="dbFilter" onchange="filterFoods(document.getElementById('dbSearch').value)">
+        <option value="">All Doshas</option>
+        <option value="vata">Vata-Pacifying</option>
+        <option value="pitta">Pitta-Pacifying</option>
+        <option value="kapha">Kapha-Pacifying</option>
+      </select>
+      <select id="dbCategory" onchange="filterFoods(document.getElementById('dbSearch').value)">
+        <option value="">All Categories</option>
+        <option value="grain">Grains</option>
+        <option value="vegetable">Vegetables</option>
+        <option value="spice">Spices</option>
+        <option value="dairy">Dairy</option>
+        <option value="fruit">Fruits
